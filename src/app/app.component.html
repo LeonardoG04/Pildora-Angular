@@ -1,12 +1,10 @@
-<header style="text-align: center; margin: 20px 0;">
-  <h1>Mi App - Demo Rutas (Clase 7)</h1>
-</header>
+<h1>Aplicación Angular con Lazy Loading (Clase 8)</h1>
 
-<nav style="text-align: center; margin-bottom: 10px;">
-  <a routerLink="/home" routerLinkActive="active">Home</a> |
-
-  <a [routerLink]="['/user', 1]" routerLinkActive="active">Usuario 1</a> |
-  <a [routerLink]="['/user', 2]" routerLinkActive="active">Usuario 2</a>
+<nav>
+  <a routerLink="/home">Inicio</a> |
+  <a routerLink="/admin">Administración</a>
 </nav>
+
+<hr>
 
 <router-outlet></router-outlet>
