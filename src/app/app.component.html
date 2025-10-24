@@ -1,3 +1,24 @@
+<h2>Pipes integrados</h2>
 
-<h1>Ejemplo de Formulario Reactivo</h1>
-<app-formulario-registro></app-formulario-registro>
+<p><strong>Texto Original: </strong>{{nombre}}</p>
+<p><strong>Mayuscula:</strong> {{nombre | uppercase}}</p>
+<p><strong>Minuscula: </strong>{{nNombre | lowercase}}</p>
+<p><strong>Titulo: </strong>{{nombre | titlecase}}</p>
+
+<p><strong>Fecha Actual: </strong>{{fecha | date:'fullDate'}}</p>
+<p><strong>Precio: </strong>{{precio | currency: 'EUR'}}</p>
+<p><strong>Porcentaje: </strong>{{porcentaje | percent}}</p>
+
+
+
+<h2>Pipes Personalizado</h2>
+<p><strong>Texto original: </strong>{{nombrePersonalizado}}</p>
+<p><strong>Capitalización: </strong>{{nombrePersonalizado | capitazar}}</p>
+
+
+<h2>Estudiante aprobados</h2>
+<ul>
+  <li *ngFor="let e of estudiante | filtroAprobado: true">
+    {{e.nombre}}
+  </li>
+</ul>
