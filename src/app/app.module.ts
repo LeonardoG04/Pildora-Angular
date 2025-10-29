@@ -4,17 +4,16 @@ import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
-import { CapitazarPipe } from './pipe/capitazar.pipe';
-import { FiltroAprobadoPipe } from './pipe/filtro-aprobado.pipe';
+import { HttpClientModule } from '@angular/common/http';
+import { UsuarioComponent } from './components/usuario/usuario.component';
 
 
 @NgModule({
   declarations: [
     AppComponent,
-    CapitazarPipe,
-    FiltroAprobadoPipe,
+    UsuarioComponent,
   ],
-  imports: [BrowserModule, ReactiveFormsModule],
+  imports: [BrowserModule, HttpClientModule],
   providers: [],
   bootstrap: [AppComponent],
 })
